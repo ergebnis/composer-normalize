@@ -119,16 +119,16 @@ final class NormalizeCommand extends Command\BaseCommand
 
         try {
             $indentFromInput = self::indentFromInput($input);
-        } catch (\RuntimeException $exception) {
+        } catch (\RuntimeException $runtimeException) {
             $io->writeError(\sprintf(
                 '<error>%s</error>',
-                $exception->getMessage(),
+                $runtimeException->getMessage(),
             ));
 
             return 1;
         }
 
-        if (null !== $indentFromInput) {
+        if ($indentFromInput instanceof \Ergebnis\Json\Normalizer\Format\Indent) {
             $indent = $indentFromInput;
         }
 
@@ -149,22 +149,22 @@ final class NormalizeCommand extends Command\BaseCommand
 
         try {
             $indentFromExtra = self::indentFromExtra($composer->getPackage()->getExtra());
-        } catch (\RuntimeException $exception) {
+        } catch (\RuntimeException $runtimeException) {
             $io->writeError(\sprintf(
                 '<error>%s</error>',
-                $exception->getMessage(),
+                $runtimeException->getMessage(),
             ));
 
             return 1;
         }
 
-        if (null !== $indentFromExtra) {
+        if ($indentFromExtra instanceof \Ergebnis\Json\Normalizer\Format\Indent) {
             $indent = $indentFromExtra;
         }
 
         if (
-            null !== $indentFromInput
-            && null !== $indentFromExtra
+            $indentFromInput instanceof \Ergebnis\Json\Normalizer\Format\Indent
+            && $indentFromExtra instanceof \Ergebnis\Json\Normalizer\Format\Indent
         ) {
             $io->write('<warning>Configuration provided via options and composer extra. Using configuration from composer extra.</warning>');
         }
@@ -200,7 +200,7 @@ final class NormalizeCommand extends Command\BaseCommand
 
         $format = Normalizer\Format\Format::fromJson($json);
 
-        if (null !== $indent) {
+        if ($indent instanceof \Ergebnis\Json\Normalizer\Format\Indent) {
             $format = $format->withIndent($indent);
         }
 
@@ -397,6 +397,7 @@ final class NormalizeCommand extends Command\BaseCommand
 
     /**
      * @throws \RuntimeException
+     * @param array<string, mixed> $extra
      */
     private static function indentFromExtra(array $extra): ?Normalizer\Format\Indent
     {
@@ -540,11 +541,11 @@ final class NormalizeCommand extends Command\BaseCommand
         string $workingDirectory
     ): int {
         $parameters = [
-            'command' => 'update',
             '--ignore-platform-reqs' => true,
             '--lock' => true,
             '--no-autoloader' => true,
             '--working-dir' => $workingDirectory,
+            'command' => 'update',
         ];
 
         if ($input->hasParameterOption('--no-ansi')) {

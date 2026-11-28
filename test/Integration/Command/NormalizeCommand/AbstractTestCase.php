@@ -126,7 +126,7 @@ abstract class AbstractTestCase extends Framework\TestCase
     ): void {
         self::assertComposerJsonFileExists($actual);
 
-        self::assertNotEquals(
+        self::assertNotSame(
             $expected->composerJsonFile()->contents(),
             $actual->composerJsonFile()->contents(),
             'Failed asserting that initial composer.json has been modified.',
@@ -245,9 +245,9 @@ abstract class AbstractTestCase extends Framework\TestCase
 
         return $application->run(
             new Console\Input\ArrayInput([
-                'command' => 'validate',
                 '--no-check-publish' => true,
                 '--working-dir' => $state->directory()->path(),
+                'command' => 'validate',
             ]),
             new Console\Output\BufferedOutput(),
         );
