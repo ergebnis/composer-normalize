@@ -44,7 +44,7 @@
     "phpstan/extension-installer": "^1.4.3",
     "phpstan/phpstan": "^2.3.7",
     "phpstan/phpstan-deprecation-rules": "^2.0.5",
-    "phpstan/phpstan-phpunit": "^2.1.2",
+    "phpstan/phpstan-phpunit": "^2.1.4",
     "phpstan/phpstan-strict-rules": "^2.1.1",
     "phpunit/phpunit": "^9.6.33",
     "symfony/filesystem": "^5.4.56 || ^6.4.50 || ^7.4.23 || ^8.1.11"
