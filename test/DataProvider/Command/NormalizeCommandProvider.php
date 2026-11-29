@@ -43,9 +43,9 @@ final class NormalizeCommandProvider
 
         /** @var array<string, string> $indentSizes */
         $indentSizes = [
-            'string-arbitrary' => $faker->sentence(),
-            'integer-zero-casted-to-string' => (string) 0,
             'integer-less-than-zero-casted-to-string' => (string) (-1 * $numberGreaterThanZero),
+            'integer-zero-casted-to-string' => (string) 0,
+            'string-arbitrary' => $faker->sentence(),
         ];
 
         foreach (self::commandInvocations() as $commandInvocation) {
