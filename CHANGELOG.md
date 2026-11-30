@@ -8,6 +8,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 
 For a full diff see [`2.59.0...main`][2.59.0...main].
 
+### Changed
+
+- Started sorting `$schema` first in `composer.json` ([#1788]), by [@localheinz]
+
 ## [`2.59.0`][2.59.0]
 
 For a full diff see [`2.58.0...2.59.0`][2.58.0...2.59.0].
@@ -1490,6 +1494,7 @@ For a full diff see [`81bc3a8...0.1.0`][81bc3a8...0.1.0].
 [#1763]: https://github.com/ergebnis/composer-normalize/pull/1763
 [#1764]: https://github.com/ergebnis/composer-normalize/pull/1764
 [#1773]: https://github.com/ergebnis/composer-normalize/pull/1773
+[#1788]: https://github.com/ergebnis/composer-normalize/pull/1788
 
 [@AlexSkrypnyk]: https://github.com/AlexSkrypnyk
 [@andrey-helldar]: https://github.com/andrey-helldar

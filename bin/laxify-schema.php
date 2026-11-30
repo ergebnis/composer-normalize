@@ -18,6 +18,16 @@ $schema = \json_decode(
     false,
 );
 
+$schema->properties = (object) \array_merge(
+    [
+        '$schema' => (object) [
+            'description' => 'URI of the JSON schema that the composer.json file conforms to.',
+            'type' => 'string',
+        ],
+    ],
+    \get_object_vars($schema->properties),
+);
+
 $schema->additionalProperties = true;
 $schema->required = [];
 
