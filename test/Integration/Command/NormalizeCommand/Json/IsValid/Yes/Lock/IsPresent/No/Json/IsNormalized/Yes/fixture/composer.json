@@ -1,4 +1,5 @@
 {
+  "$schema": "https://getcomposer.org/schema.json",
   "license": "MIT",
   "type": "library",
   "keywords": [
