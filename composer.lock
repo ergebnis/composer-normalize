@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e96d91cd84aedddc7fbb93f927437b79",
+    "content-hash": "6ce343997bbbfb394c940953e7ea3463",
     "packages": [
         {
             "name": "ergebnis/differ",
@@ -2720,22 +2720,22 @@
         },
         {
             "name": "phpstan/phpstan-phpunit",
-            "version": "2.1.5",
+            "version": "2.1.8",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpstan/phpstan-phpunit.git",
-                "reference": "f161708d8f2c530d4368fad51cfa98dcef80ee9c"
+                "reference": "bd9caafb3e7f575024e3723f5a7f3b9272f8ec0f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpstan/phpstan-phpunit/zipball/f161708d8f2c530d4368fad51cfa98dcef80ee9c",
-                "reference": "f161708d8f2c530d4368fad51cfa98dcef80ee9c",
+                "url": "https://api.github.com/repos/phpstan/phpstan-phpunit/zipball/bd9caafb3e7f575024e3723f5a7f3b9272f8ec0f",
+                "reference": "bd9caafb3e7f575024e3723f5a7f3b9272f8ec0f",
                 "shasum": ""
             },
             "require": {
                 "phar-io/version": "^3.2",
                 "php": "^7.4 || ^8.0",
-                "phpstan/phpstan": "^2.3.6"
+                "phpstan/phpstan": "^2.4.0"
             },
             "conflict": {
                 "phpunit/phpunit": "<7.0"
@@ -2772,9 +2772,9 @@
             ],
             "support": {
                 "issues": "https://github.com/phpstan/phpstan-phpunit/issues",
-                "source": "https://github.com/phpstan/phpstan-phpunit/tree/2.1.5"
+                "source": "https://github.com/phpstan/phpstan-phpunit/tree/2.1.8"
             },
-            "time": "2026-11-28T23:18:07+00:00"
+            "time": "2026-12-05T09:18:45+00:00"
         },
         {
             "name": "phpstan/phpstan-strict-rules",
