@@ -8,7 +8,6 @@ For details, take a look at the following workflow configuration files:
 - [`workflows/merge.yaml`](workflows/merge.yaml)
 - [`workflows/release.yaml`](workflows/release.yaml)
 - [`workflows/renew.yaml`](workflows/renew.yaml)
-- [`workflows/triage.yaml`](workflows/triage.yaml)
 - [`workflows/update.yaml`](workflows/update.yaml)
 
 ## Coding Standards
