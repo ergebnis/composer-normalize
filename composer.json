@@ -35,7 +35,7 @@
   },
   "require-dev": {
     "composer/composer": "^2.11.0",
-    "ergebnis/license": "^2.10.0",
+    "ergebnis/license": "^2.11.0",
     "ergebnis/php-cs-fixer-config": "^6.66.0",
     "ergebnis/phpstan-rules": "^2.18.0",
     "ergebnis/phpunit-slow-test-detector": "^2.28.0",
