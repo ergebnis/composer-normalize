@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "49394b7875370d05029de7ada3abcf8a",
+    "content-hash": "22e1fdde1f973deafacecfeddf8def43",
     "packages": [
         {
             "name": "ergebnis/differ",
@@ -1404,24 +1404,24 @@
         },
         {
             "name": "ergebnis/license",
-            "version": "2.10.0",
+            "version": "2.11.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ergebnis/license.git",
-                "reference": "a2c18f1138e697b28a76da1abf32709e470936c5"
+                "reference": "ff3accde2cc68b0206e02b039ffc8cdcd76d97b1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ergebnis/license/zipball/a2c18f1138e697b28a76da1abf32709e470936c5",
-                "reference": "a2c18f1138e697b28a76da1abf32709e470936c5",
+                "url": "https://api.github.com/repos/ergebnis/license/zipball/ff3accde2cc68b0206e02b039ffc8cdcd76d97b1",
+                "reference": "ff3accde2cc68b0206e02b039ffc8cdcd76d97b1",
                 "shasum": ""
             },
             "require": {
                 "ext-filter": "*",
-                "php": "~7.4.0 || ~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0"
+                "php": "~7.4.0 || ~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0 || ~8.7.0"
             },
             "require-dev": {
-                "ergebnis/composer-normalize": "^2.56.1",
+                "ergebnis/composer-normalize": "^2.57.0",
                 "ergebnis/data-provider": "^3.7.1",
                 "ergebnis/php-cs-fixer-config": "^6.64.3",
                 "ergebnis/phpstan-rules": "^2.17.1",
@@ -1430,7 +1430,7 @@
                 "fakerphp/faker": "^1.24.1",
                 "infection/infection": "~0.26.6",
                 "phpstan/extension-installer": "^1.4.3",
-                "phpstan/phpstan": "^2.2.15",
+                "phpstan/phpstan": "^2.3.7",
                 "phpstan/phpstan-deprecation-rules": "^2.0.5",
                 "phpstan/phpstan-phpunit": "^2.1.2",
                 "phpstan/phpstan-strict-rules": "^2.1.1",
@@ -1441,7 +1441,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-main": "2.10-dev"
+                    "dev-main": "2.11-dev"
                 },
                 "composer-normalize": {
                     "indent-size": 2,
@@ -1474,7 +1474,7 @@
                 "security": "https://github.com/ergebnis/license/blob/main/.github/SECURITY.md",
                 "source": "https://github.com/ergebnis/license"
             },
-            "time": "2026-11-19T13:17:08+00:00"
+            "time": "2026-11-24T15:48:34+00:00"
         },
         {
             "name": "ergebnis/php-cs-fixer-config",
