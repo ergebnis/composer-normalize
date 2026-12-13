@@ -34,7 +34,7 @@
     "justinrainbow/json-schema": "^5.2.12 || ^6.0.0"
   },
   "require-dev": {
-    "composer/composer": "^2.11.0",
+    "composer/composer": "^2.11.4",
     "ergebnis/license": "^2.11.0",
     "ergebnis/php-cs-fixer-config": "^6.66.0",
     "ergebnis/phpstan-rules": "^2.18.0",
