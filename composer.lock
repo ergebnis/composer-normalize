@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "b583805bc85b0fe3f65b32319c057491",
+    "content-hash": "48ae1729c4761391c2dfadb9b1d8e255",
     "packages": [
         {
             "name": "ergebnis/differ",
@@ -1706,22 +1706,22 @@
         },
         {
             "name": "ergebnis/rector-config",
-            "version": "0.6.0",
+            "version": "0.6.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ergebnis/rector-config.git",
-                "reference": "b85e8c60e466ace1c30ae7b1a5a4cef472423a50"
+                "reference": "01ced63f8d5907867880836bcd43a6bf31b7427e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ergebnis/rector-config/zipball/b85e8c60e466ace1c30ae7b1a5a4cef472423a50",
-                "reference": "b85e8c60e466ace1c30ae7b1a5a4cef472423a50",
+                "url": "https://api.github.com/repos/ergebnis/rector-config/zipball/01ced63f8d5907867880836bcd43a6bf31b7427e",
+                "reference": "01ced63f8d5907867880836bcd43a6bf31b7427e",
                 "shasum": ""
             },
             "require": {
                 "ergebnis/rector-rules": "~1.22.2",
                 "php": "~7.4.0 || ~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0 || ~8.7.0",
-                "rector/rector": "~2.9.3"
+                "rector/rector": "~2.9.4"
             },
             "require-dev": {
                 "ergebnis/composer-normalize": "^2.59.0",
@@ -1774,7 +1774,7 @@
                 "security": "https://github.com/ergebnis/rector-config/blob/main/.github/SECURITY.md",
                 "source": "https://github.com/ergebnis/rector-config"
             },
-            "time": "2026-12-06T14:53:53+00:00"
+            "time": "2026-12-08T11:58:40+00:00"
         },
         {
             "name": "ergebnis/rector-rules",
@@ -3917,16 +3917,16 @@
         },
         {
             "name": "rector/rector",
-            "version": "2.9.5",
+            "version": "2.9.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/rectorphp/rector.git",
-                "reference": "ae2faa542579ec7945a22272b4c6d17104bcb3da"
+                "reference": "f6376070f17ac83465b97651d9645b9860dbac0c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/rectorphp/rector/zipball/ae2faa542579ec7945a22272b4c6d17104bcb3da",
-                "reference": "ae2faa542579ec7945a22272b4c6d17104bcb3da",
+                "url": "https://api.github.com/repos/rectorphp/rector/zipball/f6376070f17ac83465b97651d9645b9860dbac0c",
+                "reference": "f6376070f17ac83465b97651d9645b9860dbac0c",
                 "shasum": ""
             },
             "require": {
@@ -3964,7 +3964,7 @@
             ],
             "support": {
                 "issues": "https://github.com/rectorphp/rector/issues",
-                "source": "https://github.com/rectorphp/rector/tree/2.9.5"
+                "source": "https://github.com/rectorphp/rector/tree/2.9.7"
             },
             "funding": [
                 {
@@ -3972,7 +3972,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-13T21:12:58+00:00"
+            "time": "2026-12-18T15:21:15+00:00"
         },
         {
             "name": "sebastian/cli-parser",
