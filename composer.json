@@ -42,7 +42,7 @@
     "ergebnis/rector-config": "~0.6.1",
     "fakerphp/faker": "^1.24.1",
     "phpstan/extension-installer": "^1.4.4",
-    "phpstan/phpstan": "^2.3.7",
+    "phpstan/phpstan": "^2.4.1",
     "phpstan/phpstan-deprecation-rules": "^2.0.7",
     "phpstan/phpstan-phpunit": "^2.1.11",
     "phpstan/phpstan-strict-rules": "^2.1.3",
