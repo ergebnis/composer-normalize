@@ -10,6 +10,8 @@ updates:
       prefix: "composer"
     cooldown:
       default-days: 7
+      exclude:
+        - "ergebnis/*"
       semver-major-days: 7
       semver-minor-days: 7
       semver-patch-days: 1 # zizmor: ignore[dependabot-cooldown]
@@ -29,6 +31,8 @@ updates:
       prefix: "github-actions"
     cooldown:
       default-days: 7
+      exclude:
+        - "ergebnis/*"
     directory: "/"
     groups:
       ergebnis:
