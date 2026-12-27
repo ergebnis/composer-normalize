@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "cb2d374d6f97b3bded08fe8f77ab77d4",
+    "content-hash": "81e0e4ca1a80ec36e5db0ad7da6e3e57",
     "packages": [
         {
             "name": "ergebnis/differ",
@@ -1706,28 +1706,28 @@
         },
         {
             "name": "ergebnis/rector-config",
-            "version": "0.6.1",
+            "version": "0.8.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ergebnis/rector-config.git",
-                "reference": "01ced63f8d5907867880836bcd43a6bf31b7427e"
+                "reference": "c4c8082e29133696c338a4b86449f4d1499b6702"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ergebnis/rector-config/zipball/01ced63f8d5907867880836bcd43a6bf31b7427e",
-                "reference": "01ced63f8d5907867880836bcd43a6bf31b7427e",
+                "url": "https://api.github.com/repos/ergebnis/rector-config/zipball/c4c8082e29133696c338a4b86449f4d1499b6702",
+                "reference": "c4c8082e29133696c338a4b86449f4d1499b6702",
                 "shasum": ""
             },
             "require": {
                 "ergebnis/rector-rules": "~1.22.2",
                 "php": "~7.4.0 || ~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0 || ~8.7.0",
-                "rector/rector": "~2.9.4"
+                "rector/rector": "~2.9.7"
             },
             "require-dev": {
                 "ergebnis/composer-normalize": "^2.59.0",
                 "ergebnis/data-provider": "^3.9.0",
                 "ergebnis/license": "^2.11.0",
-                "ergebnis/php-cs-fixer-config": "^6.68.0",
+                "ergebnis/php-cs-fixer-config": "^6.69.1",
                 "ergebnis/phpstan-rules": "^2.19.0",
                 "ergebnis/phpunit-slow-test-detector": "^2.29.0",
                 "fakerphp/faker": "^1.24.1",
@@ -1735,7 +1735,7 @@
                 "phpstan/extension-installer": "^1.4.4",
                 "phpstan/phpstan": "^2.3.1",
                 "phpstan/phpstan-deprecation-rules": "^2.0.7",
-                "phpstan/phpstan-phpunit": "^2.1.8",
+                "phpstan/phpstan-phpunit": "^2.1.11",
                 "phpstan/phpstan-strict-rules": "^2.1.3",
                 "phpunit/phpunit": "^9.6.38",
                 "symfony/filesystem": "^5.4.54",
@@ -1744,7 +1744,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-main": "0.6-dev"
+                    "dev-main": "0.8-dev"
                 },
                 "composer-normalize": {
                     "indent-size": 2,
@@ -1774,7 +1774,7 @@
                 "security": "https://github.com/ergebnis/rector-config/blob/main/.github/SECURITY.md",
                 "source": "https://github.com/ergebnis/rector-config"
             },
-            "time": "2026-12-08T11:58:40+00:00"
+            "time": "2026-12-24T10:24:08+00:00"
         },
         {
             "name": "ergebnis/rector-rules",
