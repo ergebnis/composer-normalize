@@ -17,6 +17,7 @@ parameters:
 		- src/
 		- test/
 		- .php-cs-fixer.php
+		- composer-dependency-analyser.php
 		- rector.php
 
 	tmpDir: .build/phpstan/
