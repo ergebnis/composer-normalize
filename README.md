@@ -25,7 +25,7 @@ When it comes to formatting `composer.json`, you have the following options:
 
 `ergebnis/composer-normalize` normalizes `composer.json`, so you don't have to.
 
-:bulb: If you want to find out more, take a look at the [examples](#examples) and read this [blog post](https://localheinz.com/blog/2018/01/15/normalizing-composer.json/).
+💡 If you want to find out more, take a look at the [examples](#examples) and read this [blog post](https://localheinz.com/blog/2018/01/15/normalizing-composer.json/).
 
 ## Installation
 
@@ -47,7 +47,7 @@ composer config allow-plugins.ergebnis/composer-normalize true
 
 to allow `ergebnis/composer-normalize` to run as a composer plugin.
 
-:bulb: The `allow-plugins` has been added to `composer/composer` to add an extra layer of security.
+💡 The `allow-plugins` has been added to `composer/composer` to add an extra layer of security.
 
 For reference, see
 
@@ -145,7 +145,7 @@ As an alternative to specifying the `--indent-size` and `--indent-style` options
 }
 ```
 
-:bulb: The configuration provided in composer extra always overrides the configuration provided via command line options.
+💡 The configuration provided in composer extra always overrides the configuration provided via command line options.
 
 ### Continuous Integration
 
