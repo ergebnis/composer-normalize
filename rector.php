@@ -30,5 +30,6 @@ return Rector\Config\Factory::fromRuleSet($ruleSet)
         __DIR__ . '/src/',
         __DIR__ . '/test/',
         __DIR__ . '/.php-cs-fixer.php',
+        __DIR__ . '/composer-dependency-analyser.php',
         __DIR__ . '/rector.php',
     ]);

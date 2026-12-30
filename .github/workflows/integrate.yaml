@@ -140,7 +140,7 @@ jobs:
       - name: "Install dependencies with phive"
         uses: "ergebnis/.github/actions/phive/install@005d2a20cf85a212b5dfef28bed2f341addcf000" # 1.17.1
         with:
-          trust-gpg-keys: "0xC00543248C87FB13,0x033E5F8D801A2F8D,0x2DF45277AEF09A2F"
+          trust-gpg-keys: "0xC00543248C87FB13,0x2DF45277AEF09A2F"
 
       - name: "Run ergebnis/composer-normalize"
         run: ".phive/composer-normalize --ansi --dry-run"
@@ -224,7 +224,7 @@ jobs:
       - name: "Install dependencies with phive"
         uses: "ergebnis/.github/actions/phive/install@005d2a20cf85a212b5dfef28bed2f341addcf000" # 1.17.1
         with:
-          trust-gpg-keys: "0xC00543248C87FB13,0x033E5F8D801A2F8D,0x2DF45277AEF09A2F"
+          trust-gpg-keys: "0xC00543248C87FB13,0x2DF45277AEF09A2F"
 
       - name: "Validate configuration for humbug/box"
         run: ".phive/box validate box.json --ansi"
@@ -271,7 +271,6 @@ jobs:
           coverage: "none"
           extensions: "none, ctype, curl, dom, iconv, json, mbstring, phar, simplexml, tokenizer, xml, xmlwriter"
           php-version: "${{ matrix.php-version }}"
-          tools: "phive"
 
       - name: "Set up problem matchers for PHP"
         run: "echo \"::add-matcher::${{ runner.tool_cache }}/php.json\""
@@ -294,13 +293,8 @@ jobs:
         with:
           dependencies: "${{ matrix.dependencies }}"
 
-      - name: "Install dependencies with phive"
-        uses: "ergebnis/.github/actions/phive/install@005d2a20cf85a212b5dfef28bed2f341addcf000" # 1.17.1
-        with:
-          trust-gpg-keys: "0xC00543248C87FB13,0x033E5F8D801A2F8D,0x2DF45277AEF09A2F"
-
-      - name: "Run maglnet/composer-require-checker"
-        run: ".phive/composer-require-checker check --ansi --config-file=$(pwd)/composer-require-checker.json --verbose"
+      - name: "Run shipmonk/composer-dependency-analyser"
+        run: "vendor/bin/composer-dependency-analyser --config=composer-dependency-analyser.php --verbose"
 
   github-actions-analysis:
     name: "GitHub Actions Analysis"

@@ -36,7 +36,7 @@ to automatically fix coding standard violations.
 
 ## Dependency Analysis
 
-We use [`maglnet/composer-require-checker`](https://github.com/maglnet/ComposerRequireChecker) to prevent the use of unknown symbols in production code.
+We use [`shipmonk/composer-dependency-analyser`](https://github.com/shipmonk-rnd/composer-dependency-analyser) to detect unused, undeclared, and misplaced dependencies.
 
 Run
 
