@@ -68,7 +68,14 @@ final class File
 
     public function contents(): string
     {
-        if (false === $this->exists || null === $this->contents) {
+        if (false === $this->exists) {
+            throw new \BadMethodCallException(\sprintf(
+                'File at "%s" did not exist or was not readable at the time of creation.',
+                $this->path,
+            ));
+        }
+
+        if (null === $this->contents) {
             throw new \BadMethodCallException(\sprintf(
                 'File at "%s" did not exist or was not readable at the time of creation.',
                 $this->path,
