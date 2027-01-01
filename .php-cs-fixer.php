@@ -3,7 +3,7 @@
 declare(strict_types=1);
 
 /**
- * Copyright (c) 2018-2027 Andreas Möller
+ * Copyright (c) 2018 Andreas Möller
  *
  * For the full copyright and license information, please view
  * the LICENSE.md file that was distributed with this source code.
@@ -17,10 +17,7 @@ use PhpCsFixer\Finder;
 
 $license = License\Type\MIT::markdown(
     __DIR__ . '/LICENSE.md',
-    License\Range::since(
-        License\Year::fromString('2018'),
-        new DateTimeZone('UTC'),
-    ),
+    License\Year::fromString('2018'),
     License\Holder::fromString('Andreas Möller'),
     License\Url::fromString('https://github.com/ergebnis/composer-normalize'),
 );
