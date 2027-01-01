@@ -321,10 +321,11 @@ final class NormalizeCommand extends Command\BaseCommand
             $composerFile,
         ));
 
-        if (
-            true === $input->getOption('no-update-lock')
-            || !$locker->isLocked()
-        ) {
+        if (true === $input->getOption('no-update-lock')) {
+            return 0;
+        }
+
+        if (!$locker->isLocked()) {
             return 0;
         }
 
@@ -371,10 +372,14 @@ final class NormalizeCommand extends Command\BaseCommand
             ));
         }
 
-        if (
-            (string) (int) $indentSize !== $indentSize
-            || 1 > $indentSize
-        ) {
+        if ((string) (int) $indentSize !== $indentSize) {
+            throw new \RuntimeException(\sprintf(
+                'Indent size needs to be an integer greater than 0, but "%s" is not.',
+                $indentSize,
+            ));
+        }
+
+        if (1 > $indentSize) {
             throw new \RuntimeException(\sprintf(
                 'Indent size needs to be an integer greater than 0, but "%s" is not.',
                 $indentSize,
