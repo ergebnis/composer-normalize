@@ -32,7 +32,10 @@ $application = new Application();
 
 $application->add($command);
 
-if (1 === \count($argv) || 'normalize' !== $argv[1]) {
+if (
+    1 === \count($argv)
+    || 'normalize' !== $argv[1]
+) {
     \array_splice(
         $argv,
         1,
