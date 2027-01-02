@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "4f6cbe92609001367b995e9e841f3657",
+    "content-hash": "ecea881a2a277c14e27b98868082acbd",
     "packages": [
         {
             "name": "ergebnis/differ",
@@ -1704,20 +1704,20 @@
         },
         {
             "name": "ergebnis/rector-config",
-            "version": "0.10.0",
+            "version": "0.10.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ergebnis/rector-config.git",
-                "reference": "1c18c22bef65d2988f4f8b093b60b59221183068"
+                "reference": "aa6ec3a2be567fc9396495ef4d587567ef4ed3d8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ergebnis/rector-config/zipball/1c18c22bef65d2988f4f8b093b60b59221183068",
-                "reference": "1c18c22bef65d2988f4f8b093b60b59221183068",
+                "url": "https://api.github.com/repos/ergebnis/rector-config/zipball/aa6ec3a2be567fc9396495ef4d587567ef4ed3d8",
+                "reference": "aa6ec3a2be567fc9396495ef4d587567ef4ed3d8",
                 "shasum": ""
             },
             "require": {
-                "ergebnis/rector-rules": "~1.26.0",
+                "ergebnis/rector-rules": "~1.26.1",
                 "php": "~7.4.0 || ~8.0.0 || ~8.1.0 || ~8.2.0 || ~8.3.0 || ~8.4.0 || ~8.5.0 || ~8.6.0 || ~8.7.0",
                 "rector/rector": "~2.9.8"
             },
@@ -1726,7 +1726,7 @@
                 "ergebnis/data-provider": "^3.9.0",
                 "ergebnis/license": "^2.11.0",
                 "ergebnis/php-cs-fixer-config": "^6.69.1",
-                "ergebnis/phpstan-rules": "^2.21.0",
+                "ergebnis/phpstan-rules": "^2.22.0",
                 "ergebnis/phpunit-slow-test-detector": "^2.29.0",
                 "ext-mbstring": "*",
                 "fakerphp/faker": "^1.24.1",
@@ -1774,20 +1774,20 @@
                 "security": "https://github.com/ergebnis/rector-config/blob/main/.github/SECURITY.md",
                 "source": "https://github.com/ergebnis/rector-config"
             },
-            "time": "2027-01-01T19:45:39+00:00"
+            "time": "2027-01-01T22:30:02+00:00"
         },
         {
             "name": "ergebnis/rector-rules",
-            "version": "1.26.0",
+            "version": "1.26.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ergebnis/rector-rules.git",
-                "reference": "f1f0d91a9a19728002c6c57421606b39ceb943ce"
+                "reference": "2f39fbe8126046b6fc1ff4522f88dea35a4f71a4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/ergebnis/rector-rules/zipball/f1f0d91a9a19728002c6c57421606b39ceb943ce",
-                "reference": "f1f0d91a9a19728002c6c57421606b39ceb943ce",
+                "url": "https://api.github.com/repos/ergebnis/rector-rules/zipball/2f39fbe8126046b6fc1ff4522f88dea35a4f71a4",
+                "reference": "2f39fbe8126046b6fc1ff4522f88dea35a4f71a4",
                 "shasum": ""
             },
             "require": {
@@ -1847,7 +1847,7 @@
                 "security": "https://github.com/ergebnis/rector-rules/blob/main/.github/SECURITY.md",
                 "source": "https://github.com/ergebnis/rector-rules"
             },
-            "time": "2027-01-01T17:44:22+00:00"
+            "time": "2027-01-01T22:18:01+00:00"
         },
         {
             "name": "ergebnis/version",
